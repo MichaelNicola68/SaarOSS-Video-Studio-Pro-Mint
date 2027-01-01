@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.deb
+*.zip
+*.sha256
+*.svmint
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.webm
+*.log
+.venv/
+.env
+build/
+dist/
+.saaross-*/

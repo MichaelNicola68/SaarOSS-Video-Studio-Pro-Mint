@@ -1,0 +1,24 @@
+SaarOSS Video Studio Pro · Linux Mint x64 · 0.1.0 Alpha 1
+Prüfstand vom 1. Januar 2027
+
+Paket
+saaross-video-studio-pro-mint_0.1.0~alpha1-1_amd64.deb
+SHA-256
+e7e2d2220eaf4f0f5ab5da8149d7f6d3d737a85b3df721593ca95348d4a5d439
+
+Zwei unabhängige Build-Verzeichnisse ergaben denselben Paketinhalt und dieselbe Prüfsumme. Die Testmaschine verwendete das DEB mit genau diesem SHA-256-Wert.
+
+Linux · isolierte Ubuntu-24.04.5-Testmaschine mit Python 3.12
+• dpkg-deb hat das DEB gelesen, extrahiert und neu gepackt. Der Vergleich der beiden extrahierten Verzeichnisse unter usr war ohne Abweichung.
+• 10 Dateien geprüft, ausführbare Startdatei und Paketprüfung kontrolliert. Python-Syntax, Schnittlogik, Desktop-Datei und Icon-Pfade geprüft.
+• Für die Distributionsprüfung wurden fünf beispielhafte ID-Einträge mit den Aktionen Installation und Update getestet. Die echte Ubuntu-Maschine hat das Mint-Paket vor dem Entpacken wie vorgesehen abgewiesen.
+
+Windows-Testrechner · gemeinsame Programmlogik mit Python 3.13, Tk 8.6 und FFmpeg 9.1
+• 15 automatisierte Tests bestanden. Dazu gehören Ausschnitt, Speichern, Wiederherstellung, Erkennung, Zeitlimit für den Schnitt, Wiedergabe-Vorabdatei, Prüfbild, Abbruch, bestehendes Ziel und lokaler Beratungsdialog mit simulierter Serverantwort.
+• MP4 mit H.264, HEVC und AV1 über CPU getestet. Beim Test mit unterschiedlich großen Clips und einer stummen Passage wurden Bildzahl und Tonverlauf geprüft.
+• Kurzer GPU-Test mit 5120 × 1440, 60 Bildern/s und Ton aus zwei Ausschnitten. HEVC und AV1 über NVIDIA NVENC ergaben je 102 Bilder. Beide Dateien wurden vollständig dekodiert. Kein Langzeittest.
+• Fenstergeometrie bei 1000 × 655, 1280 × 720 und 1400 × 850 geprüft. Testclips, Vorschau, Titel, Teilen, Reihenfolge, Rückgängig, Wiederholen und Wiederherstellung durchlaufen.
+• Der interne Prüflauf konnte H.264 mit 51 Bildern und Ton erzeugen.
+
+Offene Praxistests
+Native Installation und Abhängigkeiten auf Linux Mint, Menü und Desktop-Verknüpfung, Audiowiedergabe über ffplay, GPU-Treiber unter Mint, VAAPI, echtes LM Studio, Upgrade und Deinstallation. Die installierbare Alpha ist keine Freigabe für den Produktiveinsatz.
